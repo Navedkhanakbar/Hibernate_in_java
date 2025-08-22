@@ -13,6 +13,7 @@ public class main_app {
 
         Student student = new Student("Al-fiya",22);
 
+        // writes a sql query.
         sesssion.save(student);
 
         tx.commit();
